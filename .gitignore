@@ -1,0 +1,8 @@
+# Project-wide ignores
+.DS_Store
+.env
+backend/.env
+backend/.venv
+frontend/node_modules
+frontend/build
+.qodo
